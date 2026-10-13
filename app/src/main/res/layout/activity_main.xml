@@ -16,9 +16,9 @@
         android:gravity="center"
         android:padding="20sp" />
     <TextView
+        android:id="@+id/question"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="POLY is the #1 highschool in Baltimore City.  T/F?"
         android:textSize="18sp"
         android:textColor="#FFFFFF"
         android:gravity="center"
@@ -32,6 +32,7 @@
         android:text="True"
         android:backgroundTint="#FF5722"
         android:textColor="#FFFFFF"
+        android:textSize="25sp"
         android:layout_marginTop="20sp"/>
     <Button
         android:id="@+id/button2"
@@ -41,11 +42,18 @@
         android:text="False"
         android:backgroundTint="#FF5722"
         android:textColor="#FFFFFF"
+        android:textSize="25sp"
         android:layout_marginTop="15sp"/>
-    <TextView
+    <Button
+        android:id="@+id/submit"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text=""
-        android:id="@+id/response"/>
+        android:layout_gravity="center"
+        android:text="Submit"
+        android:backgroundTint="#FF5722"
+        android:textColor="#FFFFFF"
+        android:textSize="25sp"
+        android:layout_marginTop="40sp"/>
+
 
 </LinearLayout>
