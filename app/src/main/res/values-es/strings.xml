@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">QuizAppPolyAB</string>
+    <string name="the_poly_quiz">La Prueba de Poly!</string>
+    <string name="easy_quiz">Prueba Facil</string>
+    <string name="easy_quiz_description">- 5 preguntas - verdo/falso - conocimientos basicos sobre Poly</string>
+    <string name="hard_quiz">Prueba Dificil</string>
+    <string name="hard_quiz_description">- 3 preguntas - opcion multiple - EBK sobre Poly</string>
+    <string name="test_your_poly_knowledge">Prueba tus conocimientos sobre Poly!</string>
+    <string name="question">Pregunta</string>
+    <string name="no_more_questions">No mas preguntas</string>
+    <string name="please_pick_an_option">Elige una opcion, por favor.</string>
+    <string name="true_value">Verdo</string>
+    <string name="false_value">Falso</string>
+    <string name="submit">entregar</string>
+    <string name="hint">Pista</string>
+    <string name="hint_title">Pista:</string>
+    <string name="hint_text">texto de pista</string>
+    <string name="back">Atras</string>
+    <string name="quiz_finished">Prueba finalizado</string>
+    <string name="finish">Finalizar</string>
+    <string name="score_title">Puntaje:</string>
+    <string name="reset_quiz">Reiniciar Prueba</string>
+    <string name="email_your_score">Envia tu puntaje por correo electronico</string>
+    <string name="enter_your_email">Introduce tu correo electronico:</string>
+    <string name="easy_question1">Poly es la #1 escuela secundaria en la cuidad de Baltimore</string>
+    <string name="easy_hint1">solo piensa</string>
+    <string name="easy_question2">Poly fue fundado en 1884.</string>
+    <string name="easy_hint2">Poly no fue fundado en un ano bisiesto</string>
+    <string name="easy_question3">Poly tiene 7 treyectorias.</string>
+    <string name="easy_hint3">Tradicional, Ingenio, Ciencias de la Computacion, PLTW, JROTC...</string>
+    <string name="easy_question4">Poly ha estado en tres ubicaciones diferentes.</string>
+    <string name="easy_hint4">Poly transladado desde su segunda ubicacion en 1967.</string>
+    <string name="easy_question5">Poly fue la primera escuela segundaria en Baltimore en convertirse en mixta.</string>
+    <string name="easy_hint5">Poly convertirse en mixta en 1974</string>
+    <string name="hard_question1">Cuantas veces tuvieron que evacuar los estudiantes debido a una fuga de gas en la 2024-2025 ano escuela?</string>
+    <string name="hard_question2">Que era el puntaje de el partido de reencuentro victorioso mas reciente de Poly?</string>
+    <string name="hard_hint2">Fue un final de infarto</string>
+    <string name="hard_question3">Cual maestro ensena CSP, CSA, y desarrollo de aplicaciones?</string>
+    <string name="hard_hint3">La cabra</string>
+    <string name="hard_question3_option1">Senor Massey</string>
+    <string name="hard_question3_option2">Senora Cavasos</string>
+    <string name="hard_question3_option3">Senor Hammet</string>
+    <string name="hard_question3_option4">Senor Conry</string>
+    <string name="correct_toast">Correcto!</string>
+    <string name="incorrect_toast">INCORRECTO booooo</string>
+</resources>

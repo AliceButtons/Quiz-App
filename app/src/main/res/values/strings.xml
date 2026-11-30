@@ -1,3 +1,64 @@
 <resources>
-    <string name="app_name">QuizAppPolyAB</string>
+    <string name="app_name" translatable="false">QuizAppPolyAB</string>
+    <string name="the_poly_quiz">The Poly Quiz!</string>
+    <string name="easy_quiz">Easy Quiz</string>
+    <string name="easy_quiz_description">- 5 questions\n- true/false\n- basic Poly knowledge</string>
+    <string name="hard_quiz">Hard Quiz</string>
+    <string name="hard_quiz_description">- 3 questions\n- multiple choice\n- EBK of Poly</string>
+    <string name="test_your_poly_knowledge">Test your Poly knowledge!</string>
+    <string name="question">Question</string>
+    <string name="true_value">True</string>
+    <string name="false_value">False</string>
+    <string name="a" translatable="false">A</string>
+    <string name="b" translatable="false">B</string>
+    <string name="c" translatable="false">C</string>
+    <string name="d" translatable="false">D</string>
+    <string name="submit">Submit</string>
+    <string name="hint">Hint</string>
+    <string name="hint_title">Hint:</string>
+    <string name="hint_text">hint text</string>
+    <string name="back">Back</string>
+    <string name="score_title">Score:</string>
+    <string name="example_value" translatable="false">0</string>
+    <string name="example_score_max" translatable="false">/5</string>
+    <string name="reset_quiz">Reset Quiz</string>
+    <string name="email_your_score">Email your score</string>
+    <string name="enter_your_email">Enter your email:</string>
+    <string name="easy_question1">Poly is the #1 high school in Baltimore City.</string>
+    <string name="easy_hint1">just think</string>
+    <string name="easy_question2">Poly was founded in 1884.</string>
+    <string name="easy_hint2">Poly was not founded in a leap year</string>
+    <string name="easy_question3">Poly has 7 pathways.</string>
+    <string name="easy_hint3">Traditional, Ingenuity, Comp Sci, PLTW, JROTC...</string>
+    <string name="easy_question4">Poly has been at three different locations.</string>
+    <string name="easy_hint4">Poly moved from it\'s second location in 1967.</string>
+    <string name="easy_question5">Poly was the first high school in Baltimore to become co-ed.</string>
+    <string name="easy_hint5">Poly became co-ed in 1974</string>
+    <string name="hard_question1">How many times did students have to evacuate for gas leaks in the 2024-2025 school year?</string>
+    <string name="hard_hint1" translatable="false">23*3+2-17/3*2/12</string>
+    <string name="hard_question1_option1" translatable="false">0</string>
+    <string name="hard_question1_option2" translatable="false">2</string>
+    <string name="hard_question1_option3" translatable="false">3</string>
+    <string name="hard_question1_option4" translatable="false">5</string>
+    <string name="hard_question2">What was the score of Poly\'s most recent victorious homecoming game?</string>
+    <string name="hard_hint2">It was a nail biter</string>
+    <string name="hard_question2_option1" translatable="false">20-0</string>
+    <string name="hard_question2_option2" translatable="false">18-15</string>
+    <string name="hard_question2_option3" translatable="false">36-12</string>
+    <string name="hard_question2_option4" translatable="false">41-36</string>
+    <string name="hard_question3">Which Poly teacher teaches CSP, CSA, and App Development?</string>
+    <string name="hard_hint3">The goat</string>
+    <string name="hard_question3_option1">Mr. Massey</string>
+    <string name="hard_question3_option2">Ms. Cavasos</string>
+    <string name="hard_question3_option3">Mr. Hammet</string>
+    <string name="hard_question3_option4">Mr. Conry</string>
+    <string name="quiz_finished">Quiz finished</string>
+    <string name="no_more_questions">No more questions</string>
+    <string name="finish">Finish</string>
+    <string name="please_pick_an_option">Please pick an option.</string>
+    <string name="correct_toast">Correct!</string>
+    <string name="incorrect_toast">WRONG booooo</string>
+    <string name="light_orange" translatable="false">#FFD580</string>
+    <string name="dark_orange" translatable="false">#FF5722</string>
+
 </resources>

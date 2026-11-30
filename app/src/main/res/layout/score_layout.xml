@@ -10,7 +10,7 @@
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_gravity="center"
-        android:text="Score:"
+        android:text="@string/score_title"
         android:textSize="50sp"
         android:textColor="#FFFFFF"
         android:layout_marginTop="50sp"/>
@@ -26,20 +26,20 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:gravity="center"
-            android:layout_margin="40sp"
-            android:text="5"
+            android:layout_marginLeft="30sp"
+            android:text="@string/example_value"
             android:textColor="#FFFFFF"
-            android:textSize="300sp" />
+            android:textSize="200sp" />
 
         <TextView
             android:id="@+id/questionNum"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:gravity="center"
-            android:text="/5"
+            android:text="@string/example_score_max"
             android:textSize="50sp"
             android:textColor="#FFFFFF"
-            android:layout_margin="30sp"/>
+            />
 
     </LinearLayout>
 
@@ -49,10 +49,29 @@
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_gravity="center"
-        android:text="Reset quiz"
+        android:text="@string/reset_quiz"
+        android:textColor="#FFFFFF"
+        android:textSize="25sp"
+        android:backgroundTint="#FF5722"
+        android:layout_margin="50sp"/>
+
+    <Button
+        android:id="@+id/emailButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:layout_margin="20sp"
+        android:text="@string/email_your_score"
         android:textColor="#FFFFFF"
         android:textSize="25sp"
         android:backgroundTint="#FF5722"/>
+    <EditText
+        android:id="@+id/email"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:hint="@string/enter_your_email"
+        android:layout_gravity="center"/>
+
 
 
 </LinearLayout>

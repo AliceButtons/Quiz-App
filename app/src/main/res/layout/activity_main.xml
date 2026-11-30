@@ -5,55 +5,80 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:orientation="vertical"
-    android:background="#2196F3">
+    android:background="#FFFFFF">
 
     <TextView
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="Test your Poly knowledge!"
+        android:text="@string/the_poly_quiz"
         android:textSize="50sp"
-        android:textColor="#FFFFFF"
-        android:gravity="center"
-        android:padding="20sp" />
-    <TextView
-        android:id="@+id/question"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:textSize="18sp"
-        android:textColor="#FFFFFF"
-        android:gravity="center"
+        android:textColor="#2196F3"
+        android:layout_gravity="center"
         android:padding="20sp"
-        android:layout_marginTop="20sp"/>
-    <Button
-        android:id="@+id/button1"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:layout_gravity="center"
-        android:text="True"
-        android:backgroundTint="#FF5722"
-        android:textColor="#FFFFFF"
-        android:textSize="25sp"
-        android:layout_marginTop="20sp"/>
-    <Button
-        android:id="@+id/button2"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:layout_gravity="center"
-        android:text="False"
-        android:backgroundTint="#FF5722"
-        android:textColor="#FFFFFF"
-        android:textSize="25sp"
-        android:layout_marginTop="15sp"/>
-    <Button
-        android:id="@+id/submit"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:layout_gravity="center"
-        android:text="Submit"
-        android:backgroundTint="#FF5722"
-        android:textColor="#FFFFFF"
-        android:textSize="25sp"
         android:layout_marginTop="40sp"/>
+
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="400sp"
+        android:src="@drawable/parrot" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+            <Button
+                android:id="@+id/quizButton1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:text="@string/easy_quiz"
+                android:backgroundTint="#FF5722"
+                android:textColor="#FFFFFF"
+                android:textSize="22sp"
+                android:layout_margin="10sp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:text="@string/easy_quiz_description"
+                android:textSize="15sp"
+                android:textColor="#2196F3" />
+
+        </LinearLayout>
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <Button
+                android:id="@+id/quizButton2"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:text="@string/hard_quiz"
+                android:backgroundTint="#FF5722"
+                android:textColor="#FFFFFF"
+                android:textSize="22sp"
+                android:layout_margin="10sp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:text="@string/hard_quiz_description"
+                android:textSize="15sp"
+                android:textColor="#2196F3" />
+
+        </LinearLayout>
+
+    </LinearLayout>
 
 
 </LinearLayout>
