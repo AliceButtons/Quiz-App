@@ -20,7 +20,7 @@
     <string name="back">Back</string>
     <string name="score_title">Score:</string>
     <string name="example_value" translatable="false">0</string>
-    <string name="example_score_max" translatable="false">/5</string>
+    <string name="example_score_max" translatable="false">/10</string>
     <string name="reset_quiz">Reset Quiz</string>
     <string name="email_your_score">Email your score</string>
     <string name="enter_your_email">Enter your email:</string>

@@ -23,7 +23,7 @@ public class EasyQuiz extends AppCompatActivity {
     Button falseButton;
     Button submitButton;
     Button hintButton;
-    double score;
+    int score;
     int questionID;
     int selectedAnswer;
     List<Question> questionList;
@@ -61,7 +61,7 @@ public class EasyQuiz extends AppCompatActivity {
             @Override
             public void onClick(View v) {
                 if(questionID <= questionList.size()-1){
-                    score = score-0.5;
+                    score -= 1;
                     Intent newActivity = new Intent(EasyQuiz.this, ViewHintActivity.class);
                     newActivity.putExtra("HINT", currentQuestion.getHint());
                     startActivity(newActivity);
@@ -104,7 +104,7 @@ public class EasyQuiz extends AppCompatActivity {
                     }else{
                         if(selectedAnswer == currentQuestion.getCorrectAnswer()){
                             Toast.makeText(EasyQuiz.this, R.string.correct_toast,Toast.LENGTH_SHORT).show();
-                            score ++;
+                            score += 2;
                         }else{
                             Toast.makeText(EasyQuiz.this, R.string.incorrect_toast,Toast.LENGTH_SHORT).show();
                         }

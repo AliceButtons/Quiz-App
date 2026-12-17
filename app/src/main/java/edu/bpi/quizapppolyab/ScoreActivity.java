@@ -1,5 +1,6 @@
 package edu.bpi.quizapppolyab;
 
+import android.content.SharedPreferences;
 import android.net.Uri;
 import android.os.Bundle;
 import android.text.TextUtils;
@@ -16,13 +17,18 @@ import androidx.appcompat.app.AppCompatActivity;
 
 public class ScoreActivity extends AppCompatActivity{
 
+    private SharedPreferences topScoresFile;
+    private static final String PREF_FILE = "scorePrefs";
+    private static final String EASY_KEY = "easyScoreKey";
+    private static final String HARD_KEY = "hardScoreKey";
     TextView scoreDisplay;
     TextView questionAmount;
     Button resetQuiz;
     Button sendEmail;
     EditText userEmail;
-
-    double score;
+    int score;
+    int amountOfQuestions;
+    int totalPosPoints;
 
    @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -32,13 +38,32 @@ public class ScoreActivity extends AppCompatActivity{
         setContentView(R.layout.score_layout);
 
         Intent activity = getIntent();
-        score = activity.getDoubleExtra("F_SCORE", 0.0);
-        int amountOfQuestions = activity.getIntExtra("QUESTION_A", 0);
+        score = activity.getIntExtra("F_SCORE", 0);
+        amountOfQuestions = activity.getIntExtra("QUESTION_A", 0);
+        totalPosPoints = amountOfQuestions*2;
+
+       topScoresFile = getSharedPreferences(PREF_FILE, MODE_PRIVATE);
+       int topEasyScore = topScoresFile.getInt(EASY_KEY, 0);
+       int topHardScore = topScoresFile.getInt(HARD_KEY, 0);
+
+       SharedPreferences.Editor editor = topScoresFile.edit();
+
+       if(amountOfQuestions==5){
+           if(score > topEasyScore){
+               editor.putInt(EASY_KEY,score);
+               editor.apply();
+           }
+       }else{
+           if(score > topHardScore){
+               editor.putInt(HARD_KEY,score);
+               editor.apply();
+           }
+       }
 
         scoreDisplay = findViewById(R.id.scoreText);
-        scoreDisplay.setText(Double.toString(score));
+        scoreDisplay.setText(Integer.toString(score));
         questionAmount = findViewById(R.id.questionNum);
-        questionAmount.setText("/"+ amountOfQuestions);
+        questionAmount.setText("/"+ totalPosPoints);
 
         resetQuiz = findViewById(R.id.reset);
 

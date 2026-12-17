@@ -29,7 +29,7 @@
             android:layout_marginLeft="30sp"
             android:text="@string/example_value"
             android:textColor="#FFFFFF"
-            android:textSize="200sp" />
+            android:textSize="225sp" />
 
         <TextView
             android:id="@+id/questionNum"
@@ -37,7 +37,7 @@
             android:layout_height="wrap_content"
             android:gravity="center"
             android:text="@string/example_score_max"
-            android:textSize="50sp"
+            android:textSize="125sp"
             android:textColor="#FFFFFF"
             />
 
@@ -53,14 +53,14 @@
         android:textColor="#FFFFFF"
         android:textSize="25sp"
         android:backgroundTint="#FF5722"
-        android:layout_margin="50sp"/>
+        android:layout_marginTop="50sp"/>
 
     <Button
         android:id="@+id/emailButton"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_gravity="center"
-        android:layout_margin="20sp"
+        android:layout_margin="30sp"
         android:text="@string/email_your_score"
         android:textColor="#FFFFFF"
         android:textSize="25sp"

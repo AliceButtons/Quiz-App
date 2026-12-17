@@ -1,5 +1,6 @@
 package edu.bpi.quizapppolyab;
 
+import android.content.SharedPreferences;
 import android.content.res.ColorStateList;
 import android.graphics.Color;
 import android.os.Bundle;
@@ -25,7 +26,7 @@ public class HardQuiz extends AppCompatActivity {
     Button fourthButton;
     Button submitButton;
     Button hintButton;
-    double score;
+    int score;
     int questionID;
     int selectedAnswer;
     List<Question> questionList;
@@ -67,7 +68,7 @@ public class HardQuiz extends AppCompatActivity {
             @Override
             public void onClick(View v) {
                 if(questionID <= questionList.size()-1){
-                    score = score-0.5;
+                    score -= 1;
                     Intent newActivity = new Intent(HardQuiz.this, ViewHintActivity.class);
                     newActivity.putExtra("HINT", currentQuestion.getHint());
                     startActivity(newActivity);
@@ -136,7 +137,7 @@ public class HardQuiz extends AppCompatActivity {
                     } else{
                         if (selectedAnswer == currentQuestion.getCorrectAnswer()) {
                             Toast.makeText(HardQuiz.this, R.string.correct_toast, Toast.LENGTH_SHORT).show();
-                            score++;
+                            score += 2;
                         } else {
                             Toast.makeText(HardQuiz.this, R.string.incorrect_toast, Toast.LENGTH_SHORT).show();
                         }
