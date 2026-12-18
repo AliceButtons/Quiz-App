@@ -1,5 +1,6 @@
 package edu.bpi.quizapppolyab;
 
+import android.content.SharedPreferences;
 import android.content.res.ColorStateList;
 import android.graphics.Color;
 import android.os.Bundle;
@@ -38,6 +39,9 @@ public class EasyQuiz extends AppCompatActivity {
 
         Intent activity = getIntent();
 
+        SharedPreferences settingsFile = getSharedPreferences("prefs", MODE_PRIVATE);
+        boolean savedShow = settingsFile.getBoolean("showKey", false);
+
         questionText = findViewById(R.id.question);
         trueButton = findViewById(R.id.button1);
         falseButton = findViewById(R.id.button2);
@@ -48,11 +52,11 @@ public class EasyQuiz extends AppCompatActivity {
         selectedAnswer = -1;
 
         questionList = new ArrayList<>();
-        questionList.add(new Question(getString(R.string.easy_question1),1,getString(R.string.easy_hint1)));
-        questionList.add(new Question(getString(R.string.easy_question2),2,getString(R.string.easy_hint2)));
-        questionList.add(new Question(getString(R.string.easy_question3),1,getString(R.string.easy_hint3)));
-        questionList.add(new Question(getString(R.string.easy_question4),1,getString(R.string.easy_hint4)));
-        questionList.add(new Question(getString(R.string.easy_question5),2,getString(R.string.easy_hint5)));
+        questionList.add(new Question(getString(R.string.easy_question1),1,"true", getString(R.string.easy_hint1)));
+        questionList.add(new Question(getString(R.string.easy_question2),2,"false", getString(R.string.easy_hint2)));
+        questionList.add(new Question(getString(R.string.easy_question3),1, "true", getString(R.string.easy_hint3)));
+        questionList.add(new Question(getString(R.string.easy_question4),1,"true", getString(R.string.easy_hint4)));
+        questionList.add(new Question(getString(R.string.easy_question5),2,"false", getString(R.string.easy_hint5)));
 
         questionText.setText(questionList.get(0).getQuestion());
         currentQuestion = questionList.get(questionID);
@@ -105,6 +109,8 @@ public class EasyQuiz extends AppCompatActivity {
                         if(selectedAnswer == currentQuestion.getCorrectAnswer()){
                             Toast.makeText(EasyQuiz.this, R.string.correct_toast,Toast.LENGTH_SHORT).show();
                             score += 2;
+                        }else if(savedShow){
+                            Toast.makeText(EasyQuiz.this, "Nope, correct answer: " + questionList.get(questionID).getCorrectString(),Toast.LENGTH_SHORT).show();
                         }else{
                             Toast.makeText(EasyQuiz.this, R.string.incorrect_toast,Toast.LENGTH_SHORT).show();
                         }

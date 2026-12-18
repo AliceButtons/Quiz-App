@@ -41,6 +41,9 @@ public class HardQuiz extends AppCompatActivity {
 
         Intent activity = getIntent();
 
+        SharedPreferences settingsFile = getSharedPreferences("prefs", MODE_PRIVATE);
+        boolean savedShow = settingsFile.getBoolean("showKey", false);
+
         questionText = findViewById(R.id.question);
         firstButton = findViewById(R.id.button1);
         secondButton = findViewById(R.id.button2);
@@ -53,9 +56,9 @@ public class HardQuiz extends AppCompatActivity {
         selectedAnswer = -1;
 
         questionList = new ArrayList<>();
-        questionList.add(new Question(getString(R.string.hard_question1),3,getString(R.string.hard_hint1),getString(R.string.hard_question1_option1),getString(R.string.hard_question1_option2),getString(R.string.hard_question1_option3),getString(R.string.hard_question1_option4)));
-        questionList.add(new Question(getString(R.string.hard_question2),4,getString(R.string.hard_hint2),getString(R.string.hard_question2_option1),getString(R.string.hard_question2_option2),getString(R.string.hard_question2_option3),getString(R.string.hard_question2_option4)));
-        questionList.add(new Question(getString(R.string.hard_question3),1,getString(R.string.hard_hint3),getString(R.string.hard_question3_option1),getString(R.string.hard_question3_option2),getString(R.string.hard_question3_option3),getString(R.string.hard_question3_option4)));
+        questionList.add(new Question(getString(R.string.hard_question1),3,"3", getString(R.string.hard_hint1),getString(R.string.hard_question1_option1),getString(R.string.hard_question1_option2),getString(R.string.hard_question1_option3),getString(R.string.hard_question1_option4)));
+        questionList.add(new Question(getString(R.string.hard_question2),4, "41-36", getString(R.string.hard_hint2),getString(R.string.hard_question2_option1),getString(R.string.hard_question2_option2),getString(R.string.hard_question2_option3),getString(R.string.hard_question2_option4)));
+        questionList.add(new Question(getString(R.string.hard_question3),1,"Mr. Massey", getString(R.string.hard_hint3),getString(R.string.hard_question3_option1),getString(R.string.hard_question3_option2),getString(R.string.hard_question3_option3),getString(R.string.hard_question3_option4)));
 
         questionText.setText(questionList.get(0).getQuestion());
         firstButton.setText(questionList.get(0).getOption1());
@@ -138,7 +141,9 @@ public class HardQuiz extends AppCompatActivity {
                         if (selectedAnswer == currentQuestion.getCorrectAnswer()) {
                             Toast.makeText(HardQuiz.this, R.string.correct_toast, Toast.LENGTH_SHORT).show();
                             score += 2;
-                        } else {
+                        } else if(savedShow){
+                            Toast.makeText(HardQuiz.this, "Nope, correct Answer: " + questionList.get(questionID).getCorrectString(), Toast.LENGTH_SHORT).show();
+                        }else{
                             Toast.makeText(HardQuiz.this, R.string.incorrect_toast, Toast.LENGTH_SHORT).show();
                         }
                         if (questionID == questionList.size() - 1) {

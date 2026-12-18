@@ -3,20 +3,23 @@ package edu.bpi.quizapppolyab;
 public class Question {
     String question;
     int correctAnswer;
+    String correctString;
     String hint;
     String option1;
     String option2;
     String option3;
     String option4;
 
-    public Question(String question, int correctAnswer, String hint){
+    public Question(String question, int correctAnswer, String correctString, String hint){
         this.question = question;
         this.correctAnswer = correctAnswer;
+        this.correctString = correctString;
         this.hint = hint;
     }
-    public Question(String question, int correctAnswer, String hint, String option1, String option2, String option3, String option4){
+    public Question(String question, int correctAnswer, String correctString, String hint, String option1, String option2, String option3, String option4){
         this.question = question;
         this.correctAnswer = correctAnswer;
+        this.correctString = correctString;
         this.hint = hint;
         this.option1 = option1;
         this.option2 = option2;
@@ -30,6 +33,7 @@ public class Question {
     public int getCorrectAnswer(){
         return correctAnswer;
     }
+    public String getCorrectString(){return correctString;}
     public String getHint(){
         return hint;
     }
